@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.3 (2026-10-14): Fragerunde
+
+- Neuer Abschnitt "Fragerunde (auf Wunsch)": Auf Bitte fragt der Skill alles Wichtige ab (z. B. eine Seite oder mehrere), mit Vorschlägen, höchstens zwei Runden, und fasst die Antworten vor dem Bauen als Brief zusammen.
+- Getrennte Fragenlisten für Websites und Apps.
+
 ## v3.2 (2026-10-14): Eigene Lizenz
 
 - Lizenz von MIT auf eine eigene Lizenz umgestellt: Nutzen erlaubt (auch für bezahlte Arbeit), unveränderte Veröffentlichung und Verkauf des Skills nicht erlaubt, wesentlich veränderte Fassungen mit Verweis erlaubt, keine Haftung.

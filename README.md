@@ -11,6 +11,7 @@ Der Skill ist eine einzige Markdown-Datei, auf Deutsch (`de/`) und Englisch (`en
 ## Was er macht
 
 - **Zwei Modi.** *Website* (überzeugen, zeigen) und *App* (bedienen). Eine Landingpage bekommt eine Idee und einen starken Moment, ein Einstellungsscreen Klarheit und saubere Zustände.
+- **Fragerunde auf Wunsch.** Sag "frag mich zuerst", und der Skill fragt alles Wichtige ab: eine Seite oder mehrere, Hauptaktion, Look, Inhalte, Technik. Jede Frage mit Vorschlag, höchstens zwei Runden, am Ende ein kurzer Brief zum Bestätigen.
 - **Planen vor dem Coden.** Thema-Inventar, eine Idee mit Konkurrenztest, dann ein kompakter Plan (Farbe, Schrift, Layout, Form, Bewegung) und ein Selbstcheck gegen generische Lösungen.
 - **Slop-Katalog.** Typische KI-Muster erkennen und ersetzen: Reihen gleicher Icon-Karten, Eyebrow-Labels, Lila-Verläufe, Glas-Deko, Fade-up überall, die bekannten Haus-Stile der Modelle. Ein Muster ist nur dann ein Problem, wenn es ohne Grund gewählt wurde.
 - **Qualitätsboden.** Kontrast, Tastatur, Fokus, Formulare, leere und fehlerhafte Zustände, Robustheit bei langen Inhalten, Performance, Browser-Details.

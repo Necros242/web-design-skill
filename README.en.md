@@ -11,6 +11,7 @@ The skill is a single Markdown file, in English (`en/`) and German (`de/`). It n
 ## What it does
 
 - **Two modes.** *Website* (persuade, show) and *App* (operate). A landing page gets one idea and one strong moment; a settings screen gets clarity and clean states.
+- **Question round on request.** Say "ask me first" and the skill asks about everything that matters: one page or several, primary action, look, content, tech. Every question comes with a suggestion, at most two rounds, ending with a short brief to confirm.
 - **Plan before coding.** A subject inventory, an idea with a competitor test, then a compact plan (color, type, layout, shape, motion) and a self-check against generic solutions.
 - **Slop catalog.** Spot and replace typical AI patterns: rows of identical icon cards, eyebrow labels, purple gradients, decorative glass, fade-up everywhere, the models' well-known house styles. A pattern is only a problem when it was picked without a reason.
 - **Quality floor.** Contrast, keyboard, focus, forms, empty and error states, robustness with long content, performance, browser details.

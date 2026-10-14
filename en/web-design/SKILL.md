@@ -28,7 +28,7 @@ The mode follows the surface, not the product. A tool's landing page is Website;
 
 ## Process
 
-1. **Read the context.** Is there a `DESIGN.md`? Existing tokens (CSS variables, Tailwind config), components, screenshots? If there is code with a clear look but no DESIGN.md, keep that look and offer a DESIGN.md at the end. Establish: the subject, the audience, the *one* main job of the interface. If something is unclear, state your assumption in one line and keep going. Only ask when something blocks the work (e.g. no product name) or a wrong guess would be expensive (many screens, a redesign). A website needs at least: what the product does, what it looks like, where the main action leads, and which images exist. If any of that is missing, ask these questions together in one round (at most 4).
+1. **Read the context.** Is there a `DESIGN.md`? Existing tokens (CSS variables, Tailwind config), components, screenshots? If there is code with a clear look but no DESIGN.md, keep that look and offer a DESIGN.md at the end. Establish: the subject, the audience, the *one* main job of the interface. If something is unclear, state your assumption in one line and keep going. Only ask when something blocks the work (e.g. no product name) or a wrong guess would be expensive (many screens, a redesign). A website needs at least: what the product does, what it looks like, where the main action leads, and which images exist. If any of that is missing, ask these questions together in one round (at most 4). If the user explicitly wants to be asked, use the question round instead (see below).
 
 2. **Subject inventory** (only for new work or a redesign). Write down 6 to 10 things that belong to this project and no other: its name and what it means, materials, numbers, constraints, rituals, the typical objects of its world (ticket, label, receipt, map). The idea comes from this list. In App mode a short version is enough: there the idea usually lives in precise details, for example settings that state their concrete consequence in one sentence. **Competitor test:** put the nearest real competitor into your idea. If it still works, the idea belongs to the category, not to this project. Keep looking.
 
@@ -49,6 +49,36 @@ The mode follows the surface, not the product. A tool's landing page is Website;
 6. **Check.** If a browser tool is available, take screenshots at 390, 768 and 1440 px (light and dark, plus the key states such as error, dialog, empty) and judge only what the picture shows. If possible, also check automatically: run axe-core in the browser (finds contrast and ARIA errors), measure horizontal overflow, tab through once. Then go through the quality floor and the slop catalog. **At most two rounds of polish:** find everything, fix everything in one batch, confirm once, done. Endless self-polishing costs a lot and gains little. Blockers (broken functionality, accessibility) always get fixed, even after the second round.
 
 7. **Report** (short): direction and idea in 1 to 2 sentences, open decisions for the user, placeholder content, what could not be checked. Never claim a check that didn't run. Offer to create or update the DESIGN.md.
+
+## Question round (on request)
+
+**When:** When the user asks for it ("ask me first", "ask me questions", "question round"). For a very vague, large request (e.g. "make me a website") you may offer it in one sentence. Otherwise step 1 applies: at most 4 questions, and only when needed.
+
+**How:**
+- Read the context first (DESIGN.md, code, the conversation so far). Don't ask about what's already settled; list it as assumptions to confirm.
+- Give every question answer options and a recommendation, so "go with your suggestions" is a valid answer. If a tool for multiple-choice questions is available, use it.
+- Round 1: the essentials, at most 8 questions, one per topic. Round 2 only if answers open new questions (e.g. several pages → which pages; a form → where do submissions go). Never more than two rounds.
+- "Don't know" or no answer: take the recommendation and mention it in the report.
+- Finish with a short brief (the answers in 5 to 10 lines) and the plan from step 3. Only build after an "OK". Offer to save the brief as a draft DESIGN.md.
+
+**Questions for a website** (only ask what's still open):
+- **Purpose:** What is it about, who is it for, and what should a visitor do in the end (buy, sign up, play, get in touch, learn something)?
+- **Scope:** One page (a one-pager with sections) or several pages? Which pages or sections? One language or several?
+- **Primary action:** Where does the main button lead (link, shop, form, email)?
+- **Look:** Is there a logo, colors, fonts or a DESIGN.md? Three words for the mood? Examples they like, and what exactly about them? What's off-limits? Light, dark or both?
+- **Content:** Are there texts, images, screenshots, prices or real numbers? What stays a placeholder for now?
+- **Features:** Forms, interactive elements, how much motion (calm or lively)?
+- **Tech:** Plain HTML/CSS/JS, a framework, or an existing project (e.g. Flask templates)? Where does it run? Does it need to work offline?
+- **Requirements:** Does it need a legal notice, a privacy policy or a cookie notice? Prototype or ready to publish?
+
+**Questions for an app** (only ask what's still open):
+- **Task:** What does the user get done here, and what most often? Are there different roles (e.g. admin and regular user)?
+- **Scope:** Which screens or areas? What does the navigation look like?
+- **Data:** What is shown (lists, tables, charts), how much of it, and where does it come from? Is there a backend already?
+- **States:** What happens on first run, when there's nothing yet, on errors and while loading?
+- **Look:** Existing components or a design system? Light, dark or system theme? Compact or airy?
+- **Platform:** Web, desktop (Electron) or both? Touch? Keyboard shortcuts?
+- **Requirements:** Login needed? Several languages? Prototype or production?
 
 ## Principles
 

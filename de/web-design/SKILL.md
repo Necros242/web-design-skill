@@ -28,7 +28,7 @@ Der Modus richtet sich nach der Oberfläche, nicht nach dem Produkt. Die Landing
 
 ## Ablauf
 
-1. **Kontext lesen.** Gibt es eine `DESIGN.md`? Bestehende Tokens (CSS-Variablen, Tailwind-Config), Komponenten, Screenshots? Gibt es Code mit klarem Look, aber keine DESIGN.md, wird der Look übernommen und am Ende eine DESIGN.md angeboten. Kläre: Thema, Zielgruppe, die *eine* Hauptaufgabe der Oberfläche. Ist etwas unklar, nenne deine Annahme in einer Zeile und arbeite weiter. Fragen nur, wenn etwas blockiert (z. B. fehlender Produktname) oder ein Irrtum teuer wäre (viele Screens, Redesign). Eine Website braucht mindestens: was das Produkt tut, wie es aussieht, wohin die Hauptaktion führt und welche Bilder es gibt. Fehlt davon etwas Wesentliches, diese Fragen gebündelt in einer Runde stellen (höchstens 4).
+1. **Kontext lesen.** Gibt es eine `DESIGN.md`? Bestehende Tokens (CSS-Variablen, Tailwind-Config), Komponenten, Screenshots? Gibt es Code mit klarem Look, aber keine DESIGN.md, wird der Look übernommen und am Ende eine DESIGN.md angeboten. Kläre: Thema, Zielgruppe, die *eine* Hauptaufgabe der Oberfläche. Ist etwas unklar, nenne deine Annahme in einer Zeile und arbeite weiter. Fragen nur, wenn etwas blockiert (z. B. fehlender Produktname) oder ein Irrtum teuer wäre (viele Screens, Redesign). Eine Website braucht mindestens: was das Produkt tut, wie es aussieht, wohin die Hauptaktion führt und welche Bilder es gibt. Fehlt davon etwas Wesentliches, diese Fragen gebündelt in einer Runde stellen (höchstens 4). Will der User ausdrücklich ausgefragt werden, gilt stattdessen die Fragerunde (siehe unten).
 
 2. **Thema-Inventar** (nur bei Neuem oder Redesign). Notiere 6 bis 10 Dinge, die nur zu diesem Projekt gehören: Name und was er bedeutet, Materialien, Zahlen, Einschränkungen, Abläufe, typische Gegenstände seiner Welt (Ticket, Etikett, Quittung, Karte). Daraus entsteht die Idee. Im App-Modus reicht eine kurze Version: Dort steckt die Idee meist in präzisen Details, zum Beispiel in Einstellungen, die ihre konkrete Folge in einem Satz nennen. **Konkurrenztest:** Setz den nächsten echten Konkurrenten in die Idee ein. Funktioniert sie dann immer noch, gehört sie zur Kategorie und nicht zum Projekt. Dann such weiter.
 
@@ -49,6 +49,36 @@ Der Modus richtet sich nach der Oberfläche, nicht nach dem Produkt. Die Landing
 6. **Prüfen.** Wenn ein Browser-Tool verfügbar ist, Screenshots bei 390, 768 und 1440 px machen (hell und dunkel, dazu die wichtigsten Zustände wie Fehler, Dialog, leer) und nur bewerten, was im Bild zu sehen ist. Wenn möglich zusätzlich automatisch prüfen: axe-core im Browser ausführen (findet Kontrast- und ARIA-Fehler), horizontales Scrollen messen, einmal durchtabben. Dann Qualitätsboden und Slop-Katalog durchgehen. **Höchstens zwei Runden Feinschliff:** alles finden, alles in einem Durchgang beheben, einmal bestätigen, fertig. Endloses Selbst-Polieren kostet viel und bringt wenig. Blocker (kaputte Funktion, Zugänglichkeit) werden immer behoben, auch nach der zweiten Runde.
 
 7. **Bericht** (kurz): Richtung und Idee in 1 bis 2 Sätzen, offene Entscheidungen für den User, Platzhalter-Inhalte, was nicht geprüft werden konnte. Nie einen Check behaupten, der nicht gelaufen ist. Anlegen oder Aktualisieren der DESIGN.md anbieten.
+
+## Fragerunde (auf Wunsch)
+
+**Wann:** Wenn der User darum bittet ("frag mich zuerst", "stell mir Fragen", "Fragerunde"). Bei einem sehr vagen, grossen Auftrag (z. B. "mach mir eine Website") darf sie in einem Satz angeboten werden. Sonst gilt Schritt 1: höchstens 4 Fragen und nur, wenn nötig.
+
+**Wie:**
+- Zuerst den Kontext lesen (DESIGN.md, Code, bisheriger Chat). Was schon feststeht, nicht fragen, sondern als Annahme zum Bestätigen auflisten.
+- Jede Frage mit Antwortmöglichkeiten und einer Empfehlung, damit "nimm deine Vorschläge" als Antwort reicht. Ist ein Werkzeug für Auswahlfragen verfügbar, dieses nutzen.
+- Runde 1: das Wichtigste, höchstens 8 Fragen, eine pro Thema. Runde 2 nur, wenn Antworten neue Fragen öffnen (z. B. mehrere Seiten → welche Seiten; Formular → wohin gehen die Einsendungen). Nie mehr als zwei Runden.
+- "Weiss nicht" oder keine Antwort: die Empfehlung nehmen und im Bericht nennen.
+- Zum Schluss ein kurzer Brief (die Antworten in 5 bis 10 Zeilen) und der Plan aus Schritt 3. Erst nach einem "passt" bauen. Anbieten, den Brief als Entwurf einer DESIGN.md zu speichern.
+
+**Fragen für eine Website** (nur stellen, was offen ist):
+- **Zweck:** Worum geht es, für wen, und was soll ein Besucher am Ende tun (kaufen, anmelden, spielen, Kontakt aufnehmen, sich informieren)?
+- **Umfang:** Eine Seite (One-Pager mit Abschnitten) oder mehrere Seiten? Welche Seiten oder Abschnitte? Eine oder mehrere Sprachen?
+- **Hauptaktion:** Wohin führt der Hauptbutton (Link, Shop, Formular, E-Mail)?
+- **Look:** Gibt es Logo, Farben, Schriften oder eine DESIGN.md? Drei Wörter für die Stimmung? Vorbilder und was genau daran gefällt? Was auf keinen Fall? Hell, dunkel oder beides?
+- **Inhalte:** Gibt es Texte, Bilder, Screenshots, Preise oder echte Zahlen? Was davon bleibt vorerst Platzhalter?
+- **Funktionen:** Formulare, interaktive Elemente, wie viel Bewegung (ruhig oder lebendig)?
+- **Technik:** Reines HTML/CSS/JS, ein Framework oder ein bestehendes Projekt (z. B. Flask-Templates)? Wo läuft es? Muss es offline funktionieren?
+- **Rahmen:** Braucht es Impressum, Datenschutzerklärung oder Cookie-Hinweis? Prototyp oder fertig zum Veröffentlichen?
+
+**Fragen für eine App** (nur stellen, was offen ist):
+- **Aufgabe:** Was erledigt der User hier, und was am häufigsten? Gibt es verschiedene Rollen (z. B. Admin und normaler User)?
+- **Umfang:** Welche Screens oder Bereiche? Wie sieht die Navigation aus?
+- **Daten:** Was wird angezeigt (Listen, Tabellen, Diagramme), wie viel davon, und woher kommt es? Gibt es schon ein Backend?
+- **Zustände:** Was passiert beim ersten Start, wenn nichts da ist, bei Fehlern und beim Laden?
+- **Look:** Bestehende Komponenten oder ein Designsystem? Hell, dunkel oder Systemthema? Kompakt oder luftig?
+- **Plattform:** Web, Desktop (Electron) oder beides? Touch? Tastenkürzel?
+- **Rahmen:** Anmeldung nötig? Mehrere Sprachen? Prototyp oder produktiv?
 
 ## Grundprinzipien
 
