@@ -72,5 +72,12 @@ Für den Skill wurden diese Projekte gelesen und verglichen. Übernommen wurden 
 
 ## Lizenz
 
-[MIT](LICENSE)
+Eigene Lizenz, siehe [LICENSE](LICENSE). Kurz gesagt:
+
+- **Erlaubt:** den Skill für alles benutzen, auch für bezahlte Arbeit, und ihn für dich anpassen. Was du damit baust, gehört dir.
+- **Nicht erlaubt:** ihn unverändert oder fast unverändert veröffentlichen und ihn selbst verkaufen.
+- **Veränderte Fassungen** dürfen veröffentlicht werden, wenn sie wesentlich verändert sind und auf dieses Repository verweisen.
+- **Keine Gewähr, keine Haftung.**
+
+Das ist keine Open-Source-Lizenz.
 

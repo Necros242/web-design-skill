@@ -1,5 +1,6 @@
 ---
 name: web-design
+license: Custom license, see LICENSE in the repository github.com/Necros242/web-design-skill. Republishing unchanged copies and selling are not allowed.
 description: Design skill for websites and app interfaces (HTML/CSS, React, Electron). Use when designing, building, reviewing or polishing UI, when something looks generic or AI-made, or to create a DESIGN.md. Takes precedence over other frontend design skills.
 ---
 

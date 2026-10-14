@@ -1,21 +1,143 @@
-MIT License
+web-design – Lizenz 1.0 / License 1.0
 
 Copyright (c) 2026 Necros242
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Zuerst die deutsche Fassung, darunter die englische (English version below).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+======================================================================
+DEUTSCH
+======================================================================
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Alle Rechte vorbehalten, ausser den hier ausdrücklich erlaubten.
+Diese Lizenz gilt für alles in diesem Repository: den Skill (de/ und en/),
+die Texte und die Beispiele.
+
+1. Erlaubt
+
+- Den Skill für eigene Zwecke nutzen, auch beruflich und wenn du damit
+  Geld verdienst, zum Beispiel beim Bauen von Websites für Kunden.
+- Ihn kopieren und für dich selbst anpassen.
+- Ihn innerhalb deines Teams oder deiner Firma zur Nutzung weitergeben.
+- Das Repository auf GitHub forken und auf dieses Repository verlinken.
+- Kurze Auszüge mit Quellenangabe zitieren, zum Beispiel in einem
+  Blogpost oder einem Review.
+- Eine veränderte Fassung veröffentlichen, wenn sie wesentlich verändert
+  ist (siehe Punkt 3) und sichtbar auf dieses Repository als Ursprung
+  verweist.
+
+2. Nicht erlaubt (ohne schriftliche Erlaubnis)
+
+- Den Skill unverändert oder nur geringfügig verändert veröffentlichen
+  oder öffentlich weitergeben, zum Beispiel in einem eigenen Repository,
+  einer Skill-Sammlung, auf einem Marktplatz oder einer Website.
+  Ausgenommen sind Forks auf GitHub im Rahmen der Nutzungsbedingungen
+  von GitHub.
+- Den Skill oder eine veränderte Fassung davon verkaufen, gegen Bezahlung
+  anbieten oder in ein kostenpflichtiges Produkt einbauen, zum Beispiel
+  in ein Prompt-Paket, einen Kurs oder eine App.
+- Den Skill als eigenes Werk ausgeben.
+
+3. Was als "wesentlich verändert" gilt
+
+Eine Fassung ist wesentlich verändert, wenn der Text zum grössten Teil in
+eigenen Worten neu geschrieben, deutlich erweitert oder neu aufgebaut
+wurde. Nicht genug sind zum Beispiel: umformatieren, umbenennen, einzelne
+Wörter oder Sätze ändern, Abschnitte umstellen, kürzen ohne Neues
+hinzuzufügen, oder eine reine Übersetzung in eine andere Sprache.
+
+4. Was du baust, gehört dir
+
+Websites, Apps, Texte und Code, die du mit Hilfe des Skills erstellst,
+gehören dir. Diese Lizenz stellt daran keine Ansprüche.
+
+5. Keine Gewähr, keine Haftung
+
+Der Skill wird so bereitgestellt, wie er ist, ohne Gewähr für
+Richtigkeit, Vollständigkeit oder Eignung für einen bestimmten Zweck.
+Soweit gesetzlich zulässig, ist jede Haftung des Urhebers für Schäden
+ausgeschlossen, die durch die Nutzung des Skills oder der damit
+erstellten Ergebnisse entstehen. Ob die Ergebnisse für deinen Zweck
+taugen, prüfst du selbst.
+
+6. Verstösse
+
+Wer gegen diese Lizenz verstösst, verliert die hier gewährten Rechte.
+
+7. Anfragen
+
+Für eine Erlaubnis zu Punkt 2, zum Beispiel für eine Übersetzung oder
+eine kommerzielle Nutzung des Skills selbst, melde dich über GitHub bei
+Necros242.
+
+8. Schlussbestimmungen
+
+Es gilt Schweizer Recht. Ist eine Bestimmung unwirksam, bleiben die
+übrigen gültig. Bei Abweichungen zwischen der deutschen und der
+englischen Fassung gilt die deutsche.
+
+======================================================================
+ENGLISH
+======================================================================
+
+All rights reserved, except those expressly granted here.
+This license covers everything in this repository: the skill (de/ and
+en/), the texts and the examples.
+
+1. Allowed
+
+- Using the skill for your own purposes, including professionally and
+  to earn money, for example when building websites for clients.
+- Copying it and adapting it for yourself.
+- Sharing it within your team or company so they can use it.
+- Forking the repository on GitHub and linking to this repository.
+- Quoting short excerpts with attribution, for example in a blog post or
+  a review.
+- Publishing a modified version, if it is substantially changed (see
+  section 3) and visibly names this repository as its origin.
+
+2. Not allowed (without written permission)
+
+- Publishing or publicly distributing the skill unchanged or only
+  slightly changed, for example in your own repository, a skill
+  collection, a marketplace or a website. Forks on GitHub within
+  GitHub's Terms of Service are excepted.
+- Selling the skill or a modified version of it, offering it for a fee,
+  or including it in a paid product, for example a prompt pack, a course
+  or an app.
+- Passing the skill off as your own work.
+
+3. What counts as "substantially changed"
+
+A version is substantially changed if most of the text has been
+rewritten in your own words, significantly extended, or restructured.
+Not enough are, for example: reformatting, renaming, changing individual
+words or sentences, reordering sections, shortening without adding
+anything new, or a plain translation into another language.
+
+4. What you build is yours
+
+Websites, apps, texts and code you create with the help of the skill
+belong to you. This license makes no claim to them.
+
+5. No warranty, no liability
+
+The skill is provided as is, without any warranty of accuracy,
+completeness or fitness for a particular purpose. To the extent
+permitted by law, the author accepts no liability for damages arising
+from the use of the skill or the results created with it. You are
+responsible for checking whether the results suit your purpose.
+
+6. Violations
+
+Anyone who violates this license loses the rights granted here.
+
+7. Requests
+
+For permission regarding section 2, for example for a translation or a
+commercial use of the skill itself, contact Necros242 via GitHub.
+
+8. Final provisions
+
+Swiss law applies. If any provision is invalid, the others remain in
+effect. If the German and English versions differ, the German version
+prevails.

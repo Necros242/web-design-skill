@@ -72,4 +72,11 @@ These projects were read and compared for the skill. Ideas were taken, not text.
 
 ## License
 
-[MIT](LICENSE)
+Custom license, see [LICENSE](LICENSE). In short:
+
+- **Allowed:** using the skill for anything, including paid work, and adapting it for yourself. What you build with it is yours.
+- **Not allowed:** publishing it unchanged or nearly unchanged, and selling the skill itself.
+- **Modified versions** may be published if they are substantially changed and link back to this repository.
+- **No warranty, no liability.**
+
+This is not an open source license.

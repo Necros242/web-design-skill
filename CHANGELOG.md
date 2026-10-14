@@ -1,5 +1,10 @@
 # Changelog
 
+## v3.2 (2026-10-14): Eigene Lizenz
+
+- Lizenz von MIT auf eine eigene Lizenz umgestellt: Nutzen erlaubt (auch für bezahlte Arbeit), unveränderte Veröffentlichung und Verkauf des Skills nicht erlaubt, wesentlich veränderte Fassungen mit Verweis erlaubt, keine Haftung.
+- Lizenzhinweis im Kopf beider SKILL.md.
+
 ## v3.1 (2026-10-14): Englische Version
 
 - Neue englische Fassung unter `en/web-design/SKILL.md`, inhaltlich gleich wie die deutsche.
