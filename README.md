@@ -1,8 +1,10 @@
 # web-design
 
+[Read this in English](README.en.md)
+
 Ein Skill für Claude, der Websites und App-Oberflächen nach Entscheidungen aussehen lässt statt nach KI-Einheitslook, und der dabei Zugänglichkeit, Zustände und Details nicht vergisst.
 
-Der Skill ist eine einzige Markdown-Datei. Er braucht keine Skripte, keine Installation von Paketen und keinen Netzwerkzugriff.
+Der Skill ist eine einzige Markdown-Datei, auf Deutsch (`de/`) und Englisch (`en/`). Er braucht keine Skripte, keine Installation von Paketen und keinen Netzwerkzugriff.
 
 ![Beispiel: Startseite von Energy One](examples/screenshots/energy-one-start.png)
 
@@ -17,13 +19,15 @@ Der Skill ist eine einzige Markdown-Datei. Er braucht keine Skripte, keine Insta
 
 ## Installation
 
-**Claude Code:** Den Ordner `web-design` nach `~/.claude/skills/` kopieren (für alle Projekte) oder nach `.claude/skills/` im Projekt.
+Wähle eine Sprache und installiere nur diese. Beide Versionen heissen `web-design`.
+
+**Claude Code:** Den Ordner `de/web-design` (oder `en/web-design`) nach `~/.claude/skills/` kopieren (für alle Projekte) oder nach `.claude/skills/` im Projekt.
 
 ```
 ~/.claude/skills/web-design/SKILL.md
 ```
 
-**claude.ai:** Den Ordner `web-design` als ZIP-Datei bei deinen Skills hochladen.
+**claude.ai:** Den Ordner `de/web-design` (oder `en/web-design`) als ZIP-Datei bei deinen Skills hochladen.
 
 **Andere Tools (Cursor, Codex und Co.):** Den Inhalt von `SKILL.md` als Projektregel oder in `AGENTS.md` verwenden.
 
@@ -65,12 +69,8 @@ Für den Skill wurden diese Projekte gelesen und verglichen. Übernommen wurden 
 ## Geplant
 
 - Abschnitt für Roblox-GUIs
-- Englische Version
 
 ## Lizenz
 
 [MIT](LICENSE)
 
----
-
-**English:** `web-design` is a single-file skill for Claude that helps build websites and app UIs that look decided rather than generated, with an anti-slop catalog, an accessibility and states floor, and a DESIGN.md template. The skill text is currently in German; an English version is planned.

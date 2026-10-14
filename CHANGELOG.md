@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.1 (2026-10-14): Englische Version
+
+- Neue englische Fassung unter `en/web-design/SKILL.md`, inhaltlich gleich wie die deutsche.
+- Die deutsche Fassung liegt jetzt unter `de/web-design/SKILL.md`.
+- README auch auf Englisch (`README.en.md`).
+
 ## v3 (2026-10-14): Test im Website-Modus
 
 Getestet mit einer Landingpage für ein Idle-Spiel. Neu:
