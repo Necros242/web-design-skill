@@ -4,7 +4,7 @@ Ein Skill für Claude, der Websites und App-Oberflächen nach Entscheidungen aus
 
 Der Skill ist eine einzige Markdown-Datei. Er braucht keine Skripte, keine Installation von Paketen und keinen Netzwerkzugriff.
 
-![Testseite im Website-Modus: NOVACORE](examples/screenshots/novacore.png)
+![Beispiel: Startseite von Energy One](examples/screenshots/energy-one-start.png)
 
 ## Was er macht
 
@@ -41,18 +41,19 @@ Was der Skill entscheidet, lässt sich übersteuern. Die Reihenfolge ist: was du
 
 ## Beispiele
 
-Zwei Testseiten, mit dem Skill gebaut und geprüft (390, 768 und 1440 px, axe-core, Tastatur, reduzierte Bewegung):
+[`examples/energy-one`](examples/energy-one) ist eine Website mit fünf Seiten für einen erfundenen Energy Drink, gebaut mit dem Skill. Zum Ansehen `index.html` im Browser öffnen.
 
-| Datei | Modus | Was sie zeigt |
-|---|---|---|
-| [`examples/novacore.html`](examples/novacore.html) | Website | Landingpage für ein Idle-Spiel: Das O im Namen ist ein Kern, den man laden kann |
+- **Fabelwesen:** Wechsel zwischen drei Wesen, Dose und Bühne passen sich an.
+- **Grössen:** Grösse und Fabelwesen wählen und die eigene Dose ansehen.
+- **Platzhalter in eckigen Klammern** wie `[CHF Preis]` sind gewollt: Der Skill erfindet keine Preise oder Nährwerte.
 
+Die Schriften (Unbounded, Manrope) werden von Google Fonts geladen.
 
-Die Schriften sind in die Beispiele eingebettet und stehen unter der SIL Open Font License, siehe [`examples/font-licenses`](examples/font-licenses).
+![Beispiel: Fabelwesen-Seite von Energy One](examples/screenshots/energy-one-fabelwesen.png)
 
 ## Herkunft
 
-Für den Skill wurden diese Projekte gelesen und verglichen. Übernommen wurden Ideen, kein Text. Alles ist neu formuliert und an zwei Tests geschärft (siehe [CHANGELOG](CHANGELOG.md)).
+Für den Skill wurden diese Projekte gelesen und verglichen. Übernommen wurden Ideen, kein Text. Alles ist neu formuliert und an Tests geschärft (siehe [CHANGELOG](CHANGELOG.md)).
 
 - [Trystan-SA/claude-design-system-prompt](https://github.com/Trystan-SA/claude-design-system-prompt) (MIT)
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache 2.0)

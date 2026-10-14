@@ -2,7 +2,7 @@
 
 ## v3 (2026-10-14): Test im Website-Modus
 
-Getestet mit einer Landingpage für ein Idle-Spiel (`examples/novacore.html`). Neu:
+Getestet mit einer Landingpage für ein Idle-Spiel. Neu:
 
 - Fehlen bei einer Website wesentliche Infos (was das Produkt tut, wie es aussieht, wohin die Hauptaktion führt, welche Bilder es gibt), diese gebündelt in einer Runde erfragen.
 - Unbestätigte Produktfakten nicht als Versprechen formulieren, sondern im Bericht als "prüfen" markieren.

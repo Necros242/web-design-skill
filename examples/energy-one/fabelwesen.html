@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fabelwesen – Energy One</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="theme-dark">
+
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html">ENERGY<span>ONE</span></a>
+<nav class="nav" aria-label="Hauptnavigation">
+<a href="natur.html">Natur</a>
+<a href="fabelwesen.html" aria-current="page">Fabelwesen</a>
+<a href="groessen.html">Grössen</a>
+<a href="erhaeltlich.html">Erhältlich</a>
+</nav>
+<span class="swiss-tag"><svg width="22" height="22" viewBox="0 0 32 32" role="img" aria-label="Schweizer Kreuz"><rect width="32" height="32" rx="4" fill="#D52B1E"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>Nur in der Schweiz</span>
+</div>
+</header>
+
+<main>
+<section class="wrap stack" style="padding-block:48px 56px;gap:20px">
+<p class="eyebrow anim-in" style="color:var(--peach)">Die Fabelwesen</p>
+<h1 class="h-page anim-in d1" style="max-width:16ch">Drei Wächter. Eine Energie.</h1>
+<p class="lead anim-in d2" style="opacity:.88">Jede Dose trägt ein anderes Wesen aus den Sagen der Alpen. Wähle eines und lerne es kennen.</p>
+</section>
+
+<section class="wrap stack" style="padding-bottom:96px">
+<div role="tablist" aria-label="Fabelwesen wählen" style="display:flex;flex-wrap:wrap;gap:10px">
+<button class="tab" type="button" role="tab" data-creature-tab="drache" aria-selected="true" aria-controls="stage">Bergdrache</button>
+<button class="tab" type="button" role="tab" data-creature-tab="greif" aria-selected="false" aria-controls="stage">Greif</button>
+<button class="tab" type="button" role="tab" data-creature-tab="fuchs" aria-selected="false" aria-controls="stage">Nebelfuchs</button>
+</div>
+
+<div id="stage" class="stage" role="tabpanel" style="background:#245C45">
+<span class="star" aria-hidden="true" style="left:8%;top:14%"></span>
+<span class="star" aria-hidden="true" style="left:22%;top:70%;animation-delay:1.2s"></span>
+<span class="star" aria-hidden="true" style="left:44%;top:10%;animation-delay:2.1s"></span>
+<span class="star" aria-hidden="true" style="left:62%;top:84%;animation-delay:.6s"></span>
+<span class="star" aria-hidden="true" style="left:88%;top:20%;animation-delay:1.7s"></span>
+<span class="star" aria-hidden="true" style="left:94%;top:64%;animation-delay:2.6s"></span>
+
+<div style="display:flex;justify-content:center">
+<div class="float" style="--r:-3deg">
+<div id="stage-can" class="can" style="width:170px;height:340px;background:#1E4D3A;gap:14px">
+<svg data-icon="drache" width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 72Q34 42 55 50Q70 56 78 34L88 38L82 46Q74 68 50 66Q38 66 28 78"/><path d="M44 50L36 20L52 34L60 14L64 48"/><circle cx="80" cy="40" r="2.5" fill="#fff"/><path d="M18 72Q10 80 16 88"/></svg>
+<svg data-icon="greif" hidden width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 55Q30 30 52 28Q68 28 72 40L86 44L72 50Q66 62 50 64Z"/><circle cx="58" cy="40" r="3" fill="#fff"/><path d="M44 30Q38 16 48 10M54 28Q54 14 64 12"/><path d="M46 64Q30 78 22 90M52 66Q42 82 38 94M58 64Q54 82 56 94"/></svg>
+<svg data-icon="fuchs" hidden width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 26L42 46L58 46L72 26L68 56Q50 76 32 56Z"/><circle cx="42" cy="54" r="2.5" fill="#fff"/><circle cx="58" cy="54" r="2.5" fill="#fff"/><path d="M62 70Q88 68 84 92M56 74Q76 84 70 98M50 76Q60 92 50 100"/></svg>
+<span class="brand" style="font-size:18px">ENERGY ONE</span>
+<span class="tag" id="stage-caps" style="font-size:12px">BERGDRACHE</span>
+</div>
+</div>
+</div>
+
+<div class="stack" style="gap:20px" aria-live="polite">
+<p class="eyebrow" id="stage-home" style="opacity:.85">Wohnt unter dem Gletscher</p>
+<h2 class="h-sec" id="stage-name" style="font-size:clamp(36px,5vw,64px)">Bergdrache</h2>
+<p id="stage-story" style="max-width:32rem;font-size:18px;line-height:1.65">Er schläft tief unter dem Eis und erwacht, wenn du Kraft brauchst. Wer ihn auf der Dose sieht, weiss: Jetzt geht es los.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span class="chip" id="stage-t1">Stark</span><span class="chip" id="stage-t2">Geduldig</span><span class="chip" id="stage-dose">Grüne Dose</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="wrap" style="padding-bottom:96px">
+<div class="reveal" style="border:2px dashed rgba(234,241,238,.35);border-radius:28px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div class="stack" style="gap:8px;flex:1 1 320px;min-width:0">
+<h2 style="font-size:28px">Sammle alle drei</h2>
+<p style="opacity:.85">Jedes Wesen gibt es in beiden Grössen, 33 cl und 0,5 l.</p>
+</div>
+<a class="btn btn-light" href="groessen.html">Zu den Grössen →</a>
+</div>
+</section>
+</main>
+
+<footer class="site-footer" style="border-color:rgba(234,241,238,.12)">
+<div class="wrap">
+<a class="logo" href="index.html">ENERGY<span>ONE</span></a>
+<span>Dose bitte ins Alu-Recycling.</span>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

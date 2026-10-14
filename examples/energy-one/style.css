@@ -1,0 +1,162 @@
+/* Energy One – gemeinsames Stylesheet */
+:root{
+  --ice:#EAF1EE; --ink:#10251C; --ember:#E85D2C; --peach:#F7B28F; --white:#fff;
+  --drache:#1E4D3A; --greif:#2C5D8F; --fuchs:#D9562B; --fuchs-dark:#B8441C; --swiss:#D52B1E;
+  --display:"Unbounded",system-ui,sans-serif; --body:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--ice);overflow-x:hidden;line-height:1.5}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:24px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+p{margin:0}
+
+/* Header */
+.site-header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-block:24px}
+.logo{font-family:var(--display);font-weight:900;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--ember)}
+.nav{display:flex;flex-wrap:wrap;gap:24px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none;padding-block:6px}
+.nav a:hover{color:var(--ember)}
+.nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:3px;text-underline-offset:6px}
+.swiss-tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.theme-dark{background:var(--ink);color:var(--ice)}
+.theme-dark .logo span{color:var(--peach)}
+.theme-dark .nav a:hover{color:var(--peach)}
+.theme-dark .nav a[aria-current="page"]{text-decoration-color:var(--peach)}
+.theme-ember{background:var(--ember)}
+.theme-ember .logo span{color:var(--white)}
+.theme-ember .nav a:hover{color:var(--white)}
+.theme-ember .nav a[aria-current="page"]{text-decoration-color:var(--ink)}
+
+/* Typo */
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.h-hero{font-weight:900;font-size:clamp(40px,7vw,92px);line-height:.96;letter-spacing:-.035em}
+.h-page{font-weight:900;font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.035em}
+.h-sec{font-weight:900;font-size:clamp(30px,4vw,52px);line-height:1.04;letter-spacing:-.03em}
+.lead{font-size:19px;line-height:1.6;max-width:34rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .25s ease,background .25s ease,color .25s ease;border:2px solid var(--ink)}
+.btn-solid{background:var(--ink);color:var(--ice)}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn:hover{transform:translateY(-3px);background:var(--ember);border-color:var(--ember);color:#fff}
+.btn-light{background:var(--ice);color:var(--ink);border-color:var(--ice)}
+:focus-visible{outline:3px solid var(--ember);outline-offset:3px}
+
+/* Layout helpers */
+.split{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.split > *{flex:1 1 440px;min-width:0}
+.stack{display:flex;flex-direction:column;gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.section{padding-block:96px}
+.card{background:#fff;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px;transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(16,37,28,.45)}
+.card h3{font-size:20px}
+
+/* Dose */
+.can{position:relative;border-radius:22px 22px 26px 26px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;
+  box-shadow:inset 10px 0 18px rgba(255,255,255,.18),inset -14px 0 22px rgba(0,0,0,.28),0 30px 50px -20px rgba(16,37,28,.55);
+  transition:height .7s cubic-bezier(.2,.8,.2,1),width .7s cubic-bezier(.2,.8,.2,1),background .5s ease}
+.can::before{content:"";position:absolute;left:0;right:0;top:0;height:16px;background:linear-gradient(#cfd6d3,#8e9894);border-bottom:2px solid rgba(0,0,0,.2)}
+.can::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(#8e9894,#cfd6d3)}
+.can .brand{font-family:var(--display);font-weight:900;font-size:14px}
+.can .tag{font-size:11px;font-weight:700;letter-spacing:.16em}
+.can-drache{background:var(--drache)} .can-greif{background:var(--greif)} .can-fuchs{background:var(--fuchs)}
+
+/* Animationen */
+@keyframes in{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-18px) rotate(var(--r,0deg))}}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.9}100%{transform:translateY(-500px) scale(1.1);opacity:0}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes glow{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.6;transform:scale(1.08)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes drop{0%{transform:translateY(-40px);opacity:0}20%,80%{opacity:1}100%{transform:translateY(160px);opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.85) rotate(-8deg)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+
+.anim-in{animation:in .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}.d4{animation-delay:.5s}
+.float{animation:float 5s ease-in-out infinite}
+.bubble{position:absolute;bottom:0;border-radius:50%;border:2px solid rgba(16,37,28,.25);animation:rise 7s linear infinite}
+.glow{animation:glow 4s ease-in-out infinite}
+.spin{animation:spin 18s linear infinite}
+.sway{transform-origin:50% 100%;animation:sway 4s ease-in-out infinite}
+.drop{position:absolute;width:10px;height:14px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--greif);animation:drop 3.4s ease-in infinite}
+.pop{animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+.star{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--ice);animation:twinkle 3s ease-in-out infinite}
+.pulse{position:absolute;inset:0;border-radius:50%;background:var(--ink);animation:pulse 2.4s ease-out infinite}
+
+/* Scroll-Reveal: Inhalte sind sichtbar, bis JS sie gezielt animiert */
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.visible{opacity:1;transform:none}
+
+/* Laufband */
+.marquee{background:var(--ink);color:var(--ice);padding:18px 0;transform:rotate(-1.5deg);margin:0 -20px;overflow:hidden}
+.marquee-track{display:flex;gap:40px;width:max-content;animation:marquee 26s linear infinite;font-family:var(--display);font-weight:700;font-size:22px;white-space:nowrap}
+.marquee-track .star-sep{color:var(--ember)}
+
+/* Start-Hero */
+.hero-stage{position:relative;height:560px;display:flex;align-items:flex-end;justify-content:center;gap:22px}
+.hero-glow{position:absolute;left:50%;top:46%;width:440px;height:440px;max-width:100%;margin:-220px 0 0 -220px;border-radius:50%;background:var(--peach)}
+.badge{position:absolute;right:2%;top:4%;width:120px;height:120px}
+.badge .cross{position:absolute;left:43px;top:43px}
+
+/* Kacheln */
+.tile{border-radius:28px;padding:32px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;text-decoration:none;transition:transform .35s ease,box-shadow .35s ease}
+.tile:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(16,37,28,.5)}
+.tile strong{font-family:var(--display);font-size:24px}
+.tile .arrow{font-weight:700;transition:transform .3s ease;display:inline-block}
+.tile:hover .arrow{transform:translateX(6px)}
+
+/* Auswahl-Buttons */
+.pills{display:inline-flex;gap:6px;padding:6px;border-radius:999px;background:#fff}
+.pill{min-height:48px;padding:0 26px;border:0;border-radius:999px;font-family:var(--display);font-weight:700;font-size:16px;background:transparent;color:var(--ink);cursor:pointer;transition:background .25s ease,color .25s ease}
+.pill[aria-pressed="true"]{background:var(--ink);color:var(--ice)}
+.dot{width:48px;height:48px;border-radius:50%;border:4px solid transparent;cursor:pointer;transition:transform .2s ease}
+.dot:hover{transform:scale(1.1)}
+.dot[aria-pressed="true"]{border-color:var(--ink)}
+.tab{min-height:52px;padding:0 26px;border-radius:999px;border:2px solid var(--ice);font-family:var(--display);font-weight:700;font-size:15px;background:transparent;color:var(--ice);cursor:pointer;transition:background .25s ease,color .25s ease,transform .25s ease}
+.tab:hover{transform:translateY(-2px)}
+.tab[aria-selected="true"]{background:var(--ice);color:var(--ink)}
+.stat{background:#fff;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:4px}
+.stat span{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.stat strong{font-family:var(--display);font-size:24px;font-variant-numeric:tabular-nums}
+
+/* Fabelwesen-Bühne */
+.stage{position:relative;border-radius:36px;padding:56px 40px;display:flex;flex-wrap:wrap;gap:48px;align-items:center;overflow:hidden;transition:background .6s ease}
+.stage > div{flex:1 1 320px;min-width:0;position:relative}
+.chip{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:700;font-size:14px}
+
+/* Städte */
+.city{padding:12px 20px;border-radius:999px;border:2px solid var(--ink);font-weight:700;transition:background .25s ease,color .25s ease}
+.city:hover{background:var(--ink);color:var(--ice)}
+
+/* Tabelle */
+.table-box{overflow-x:auto;background:#fff;border-radius:24px;padding:8px 24px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td{padding:14px 0;border-bottom:1px solid rgba(16,37,28,.12)}
+tr:last-child td{border-bottom:0}
+td:last-child{text-align:right;font-weight:700}
+
+/* Footer */
+.site-footer{border-top:2px solid rgba(16,37,28,.12)}
+.site-footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-block:40px;font-size:14px}
+.site-footer .logo{font-size:18px}
+
+@media (max-width:640px){
+  .hero-stage{height:440px;gap:10px}
+  .hero-stage .can{transform:scale(.8)}
+  .badge{width:90px;height:90px}
+  .section{padding-block:72px}
+  .stage{padding:40px 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}

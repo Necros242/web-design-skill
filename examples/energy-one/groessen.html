@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grössen – Energy One</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="index.html">ENERGY<span>ONE</span></a>
+<nav class="nav" aria-label="Hauptnavigation">
+<a href="natur.html">Natur</a>
+<a href="fabelwesen.html">Fabelwesen</a>
+<a href="groessen.html" aria-current="page">Grössen</a>
+<a href="erhaeltlich.html">Erhältlich</a>
+</nav>
+<span class="swiss-tag"><svg width="22" height="22" viewBox="0 0 32 32" role="img" aria-label="Schweizer Kreuz"><rect width="32" height="32" rx="4" fill="#D52B1E"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg>Nur in der Schweiz</span>
+</div>
+</header>
+
+<main>
+<section class="wrap stack" style="padding-block:48px 32px;gap:20px">
+<p class="eyebrow anim-in" style="color:var(--greif)">Grössen</p>
+<h1 class="h-page anim-in d1">Zwei Grössen. Gleich wild.</h1>
+<p class="lead anim-in d2">Wähle Grösse und Fabelwesen und sieh dir deine Dose an.</p>
+</section>
+
+<section class="wrap split" style="padding-block:32px 96px">
+<div class="stack">
+<div class="stack" style="gap:10px">
+<span class="eyebrow" style="font-size:13px">Grösse</span>
+<div class="pills" role="group" aria-label="Grösse wählen" style="align-self:flex-start">
+<button class="pill" type="button" data-size="33" aria-pressed="true">33 cl</button>
+<button class="pill" type="button" data-size="50" aria-pressed="false">0,5 l</button>
+</div>
+</div>
+<div class="stack" style="gap:10px">
+<span class="eyebrow" style="font-size:13px">Fabelwesen: <span id="size-creature">Bergdrache</span></span>
+<div role="group" aria-label="Fabelwesen wählen" style="display:flex;gap:12px">
+<button class="dot" type="button" data-dot="drache" aria-label="Bergdrache" aria-pressed="true" style="background:var(--drache)"></button>
+<button class="dot" type="button" data-dot="greif" aria-label="Greif" aria-pressed="false" style="background:var(--greif)"></button>
+<button class="dot" type="button" data-dot="fuchs" aria-label="Nebelfuchs" aria-pressed="false" style="background:var(--fuchs)"></button>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:440px">
+<div class="stat"><span>Inhalt</span><strong id="size-volume">33 cl</strong></div>
+<div class="stat"><span>Preis</span><strong>[CHF Preis]</strong></div>
+</div>
+<p id="size-blurb" style="font-size:17px;line-height:1.6;max-width:30rem" aria-live="polite">Die Handliche für unterwegs. Passt in jede Jackentasche und jeden Rucksack.</p>
+</div>
+
+<div style="position:relative;height:480px;display:flex;align-items:flex-end;justify-content:center">
+<span class="bubble" aria-hidden="true" style="left:20%;width:12px;height:12px"></span>
+<span class="bubble" aria-hidden="true" style="left:38%;width:8px;height:8px;animation-delay:1.6s"></span>
+<span class="bubble" aria-hidden="true" style="left:66%;width:16px;height:16px;animation-delay:2.8s"></span>
+<span class="bubble" aria-hidden="true" style="left:82%;width:9px;height:9px;animation-delay:4s"></span>
+<div aria-hidden="true" style="position:absolute;bottom:0;left:10%;right:10%;height:2px;background:rgba(16,37,28,.2)"></div>
+<div id="size-can" class="can" style="width:132px;height:290px;background:var(--drache)">
+<svg data-icon="drache" width="96" height="96" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 72Q34 42 55 50Q70 56 78 34L88 38L82 46Q74 68 50 66Q38 66 28 78"/><path d="M44 50L36 20L52 34L60 14L64 48"/><circle cx="80" cy="40" r="2.5" fill="#fff"/><path d="M18 72Q10 80 16 88"/></svg>
+<svg data-icon="greif" hidden width="96" height="96" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 55Q30 30 52 28Q68 28 72 40L86 44L72 50Q66 62 50 64Z"/><circle cx="58" cy="40" r="3" fill="#fff"/><path d="M44 30Q38 16 48 10M54 28Q54 14 64 12"/><path d="M46 64Q30 78 22 90M52 66Q42 82 38 94M58 64Q54 82 56 94"/></svg>
+<svg data-icon="fuchs" hidden width="96" height="96" viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M28 26L42 46L58 46L72 26L68 56Q50 76 32 56Z"/><circle cx="42" cy="54" r="2.5" fill="#fff"/><circle cx="58" cy="54" r="2.5" fill="#fff"/><path d="M62 70Q88 68 84 92M56 74Q76 84 70 98M50 76Q60 92 50 100"/></svg>
+<span class="brand" style="font-size:15px">ENERGY ONE</span>
+<span class="tag" id="size-can-volume" style="font-size:12px">33 cl</span>
+</div>
+</div>
+</section>
+
+<section style="background:#fff">
+<div class="wrap section stack" style="gap:32px">
+<h2 class="h-sec reveal">Im Vergleich</h2>
+<div class="grid">
+<div class="card reveal" style="background:var(--ice)">
+<strong style="font-family:var(--display);font-size:40px">33 cl</strong>
+<span class="eyebrow" style="font-size:13px;color:var(--greif)">Die Handliche</span>
+<p>Kompakt für unterwegs, zwischen zwei Lektionen oder auf dem Velo.</p>
+<span style="font-weight:700">[CHF Preis]</span>
+</div>
+<div class="card reveal" style="background:var(--ink);color:var(--ice)">
+<strong style="font-family:var(--display);font-size:40px">0,5 l</strong>
+<span class="eyebrow" style="font-size:13px;color:var(--peach)">Die Grosse</span>
+<p>Mehr Inhalt für lange Tage, Lernsessions und Touren in die Berge.</p>
+<span style="font-weight:700">[CHF Preis]</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<a class="logo" href="index.html">ENERGY<span style="color:var(--fuchs-dark)">ONE</span></a>
+<a href="erhaeltlich.html" style="font-weight:700;text-decoration:none">Weiter: Wo erhältlich →</a>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
