@@ -8,7 +8,7 @@ description: Design skill for websites and app interfaces (HTML/CSS, React, Elec
 
 Goal: interfaces that look decided rather than like the average of every page a model has ever seen, and that work for real people (keyboard, screen reader, phone, bad network).
 
-This skill needs no scripts and no network access. It covers websites and web/desktop apps. Roblox GUIs are not covered yet (planned as a separate section).
+This skill needs no scripts and no network access. It covers websites and web/desktop apps.
 
 ## Precedence
 

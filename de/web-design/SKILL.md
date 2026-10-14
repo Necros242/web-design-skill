@@ -8,7 +8,7 @@ description: Eigener Design-Skill für Websites und App-Oberflächen (HTML/CSS, 
 
 Ziel: Oberflächen, die nach Entscheidungen aussehen statt nach dem Durchschnitt aller Seiten, die ein Modell je gesehen hat, und die für echte Menschen funktionieren (Tastatur, Screenreader, Handy, schlechtes Netz).
 
-Dieser Skill braucht keine Skripte und keinen Netzwerkzugriff. Gilt für Websites und Web-/Desktop-Apps. Roblox-GUIs sind noch nicht abgedeckt (geplant als eigener Abschnitt).
+Dieser Skill braucht keine Skripte und keinen Netzwerkzugriff. Gilt für Websites und Web-/Desktop-Apps.
 
 ## Vorrang
 
