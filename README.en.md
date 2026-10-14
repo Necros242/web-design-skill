@@ -67,10 +67,6 @@ These projects were read and compared for the skill. Ideas were taken, not text.
 - [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) (MIT)
 - Google Stitch's DESIGN.md format and Anthropic's `frontend-design` skill (ideas only)
 
-## Planned
-
-- A section for Roblox GUIs
-
 ## License
 
 Custom license, see [LICENSE](LICENSE). In short:
